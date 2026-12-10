@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project demos | Gadzama Martins Amos</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+section{padding:3rem 0}
+button,select,textarea,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.5rem .8rem;max-width:100%}
+button{cursor:pointer;margin:.25rem .25rem .25rem 0}
+textarea{width:100%;min-height:9rem}
+label{display:block;margin-bottom:.7rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+<p style="padding-top:1.5rem"><a href="index.html#projects">Back to portfolio</a></p>
+
+<section id="quiz">
+  <h2>Anatomy Quiz Trainer</h2>
+  <p id="q"></p>
+  <div id="opts"></div>
+  <p id="fb" aria-live="polite"></p>
+  <button id="next" hidden>Next question</button>
+</section>
+
+<section id="scorecard">
+  <h2>AI Output Scorecard</h2>
+  <label>Output name <input id="name" placeholder="Video A"></label>
+  <div id="criteria"></div>
+  <button id="add">Add score</button> <button id="csv">Download CSV</button>
+  <ul id="rows"></ul>
+</section>
+
+<section id="checker">
+  <h2>Annotation Quality Checker</h2>
+  <p>Enter one label per line, in the same item order.</p>
+  <div class="two">
+    <label>Annotator A<textarea id="a">cat
+dog
+dog
+bird
+cat</textarea></label>
+    <label>Annotator B<textarea id="b">cat
+dog
+cat
+bird
+cat</textarea></label>
+  </div>
+  <button id="check">Compare labels</button>
+  <p id="result" aria-live="polite"></p>
+  <ul id="diffs"></ul>
+</section>
+</main>
+<script src="demos.js"></script>
+</body>
+</html>

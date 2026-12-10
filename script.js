@@ -1,6 +1,6 @@
 // Add your contact details between the quotes. Buttons stay hidden while empty.
-const EMAIL = "";      // example format: "name@domain.com"
-const LINKEDIN = "";   // paste your full LinkedIn profile link
+const EMAIL = "Gadzamaamartinss@gmail.com";
+const LINKEDIN = "https://www.linkedin.com/in/martins-gadzama-a94986445";
 
 document.documentElement.classList.add("js");
 

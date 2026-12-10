@@ -8,3 +8,5 @@ Built with HTML, CSS and JavaScript. Intended address: https://gadzamamartins.gi
 - `index.html`: page content
 - `style.css`: design
 - `script.js`: menu and contact links
+- `demos.html`, `demos.js`: three working demo projects
+
